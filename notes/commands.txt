@@ -1,0 +1,5 @@
+git init
+git clone https://github.com/thanabodee-khanthaphaet/lab01-69114540143.git
+git status
+git add .
+git commit -m "Initial commit"
